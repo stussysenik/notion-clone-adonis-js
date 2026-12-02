@@ -19,6 +19,7 @@ router
     router.post('/app/pages', [PagesController, 'store'])
     router.get('/app/pages/:id', [PagesController, 'show'])
     router.patch('/app/pages/:id', [PagesController, 'update'])
+    router.delete('/app/pages/:id', [PagesController, 'destroy'])
     router.post('/app/pages/:pageId/blocks', [BlocksController, 'store'])
     router.patch('/app/blocks/:id', [BlocksController, 'update'])
     router.delete('/app/blocks/:id', [BlocksController, 'destroy'])
